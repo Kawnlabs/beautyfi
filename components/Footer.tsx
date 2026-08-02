@@ -1,21 +1,23 @@
 import BookButton from "./BookButton";
+import { InstaArt } from "./Art";
 import { Arrow } from "./Icons";
 import { site } from "@/lib/site";
 
+const tiles = [
+  { tint: "i1", cx: 70, cy: 70, r: 60 },
+  { tint: "i2", cx: 140, cy: 130, r: 65 },
+  { tint: "i3", cx: 90, cy: 140, r: 60 },
+  { tint: "i2", cx: 60, cy: 120, r: 55 },
+  { tint: "i1", cx: 130, cy: 70, r: 58 },
+  { tint: "i2", cx: 100, cy: 100, r: 62 },
+] as const;
+
 const links = [
-  { href: "#treatments", label: "Services" },
+  { href: "#treatments", label: "Treatments" },
   { href: "#reviews", label: "Reviews" },
   { href: "#gallery", label: "Gallery" },
   { href: "#visit", label: "Visit" },
 ];
-
-const notes = [
-  "Appointments recommended",
-  "Walk-ins welcome",
-  "Children welcome",
-  "Free Wi-Fi",
-  "Paid street parking nearby",
-] as const;
 
 export default function Footer() {
   return (
@@ -32,7 +34,7 @@ export default function Footer() {
               {site.phone.display}
             </p>
             <BookButton variant="white" className="foot-cta">
-              Request appointment <Arrow />
+              Book now <Arrow />
             </BookButton>
           </div>
 
@@ -48,10 +50,12 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="ft">Good to know</div>
-            <div className="flinks" aria-label="Salon notes">
-              {notes.map((note) => (
-                <span key={note}>{note}</span>
+            <div className="ft">On Instagram</div>
+            <div className="insta">
+              {tiles.map((t, i) => (
+                <a href="#" aria-label="Instagram post" key={i}>
+                  <InstaArt tint={t.tint} cx={t.cx} cy={t.cy} r={t.r} />
+                </a>
               ))}
             </div>
           </div>
@@ -59,9 +63,9 @@ export default function Footer() {
 
         <div className="fbot">
           <span>
-            © {new Date().getFullYear()} {site.name} · Hackney, London
+            © {new Date().getFullYear()} {site.name} · Cheltenham, United Kingdom
           </span>
-          <span>Appointments with Liz</span>
+          <span>Appointments by Shellie</span>
         </div>
       </div>
     </footer>

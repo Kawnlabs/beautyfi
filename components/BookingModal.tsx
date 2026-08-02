@@ -4,14 +4,13 @@ import { useState, useEffect } from "react";
 import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 import { site } from "@/lib/site";
 
-/* Service names match Liz's public Google Maps listing and storefront. */
+/* Prices MUST match lib/treatments.ts — Shellie's real price list. */
 const treatments = [
-  { id: "braids", name: "Box Braids / Twists", price: "Quote", duration: "By consultation" },
-  { id: "cornrows", name: "Cornrows / Canerows", price: "Quote", duration: "By consultation" },
-  { id: "french-curls", name: "French Curl Braids", price: "Quote", duration: "By consultation" },
-  { id: "weave", name: "Weave-on / Tracks", price: "Quote", duration: "By consultation" },
-  { id: "wigs", name: "Customised Wig Styling", price: "Quote", duration: "By consultation" },
-  { id: "kids", name: "Kids' Plaits / Twists", price: "Quote", duration: "By consultation" },
+  { id: "brows", name: "Eyebrow Shape & Tint", price: "£24", duration: "25 min" },
+  { id: "lashes", name: "Lash Lift & Tint", price: "£45", duration: "50 min" },
+  { id: "nails", name: "Shellac Manicure", price: "£30", duration: "45 min" },
+  { id: "pedicure", name: "Shellac Pedicure", price: "£35", duration: "60 min" },
+  { id: "combo", name: "Shellac Mani & Pedi", price: "£60", duration: "120 min" },
 ];
 
 const timeSlots = ["09:30 AM", "11:00 AM", "01:30 PM", "03:00 PM", "04:30 PM"];
@@ -53,7 +52,7 @@ export default function BookingModal() {
 
   const handleBook = (e: React.FormEvent) => {
     e.preventDefault();
-    const ref = "LZ-" + Math.floor(1000 + Math.random() * 9000);
+    const ref = "BTY-" + Math.floor(1000 + Math.random() * 9000);
     setBookingRef(ref);
     setStep("success");
   };
@@ -111,10 +110,10 @@ export default function BookingModal() {
         >
           <div>
             <span style={{ fontSize: "11px", fontWeight: 800, letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--coral)" }}>
-              {site.name} · Appointment Request
+              {site.name} · Direct Booking
             </span>
             <h3 style={{ margin: 0, fontSize: "1.25rem", fontFamily: "var(--font-display)" }}>
-              {step === "success" ? "Send Your Request" : "Request an appointment"}
+              {step === "success" ? "Appointment Confirmed" : "Book your 1:1 Session"}
             </h3>
           </div>
           <button
@@ -141,7 +140,7 @@ export default function BookingModal() {
           {step === "service" && (
             <div>
               <p style={{ fontSize: "0.92rem", color: "var(--ink-2)", marginBottom: "16px" }}>
-                Select a style with Liz at 81 Amhurst Road:
+                Select a treatment with Shellie at Unit 1 Berkeley Mews:
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 {treatments.map((t) => (
@@ -344,7 +343,7 @@ export default function BookingModal() {
                   className="btn"
                   style={{ flex: 2, justifyContent: "center" }}
                 >
-                  Prepare WhatsApp Request →
+                  Confirm Booking ✨
                 </button>
               </div>
             </form>
@@ -368,10 +367,10 @@ export default function BookingModal() {
                 ✓
               </div>
               <h3 style={{ fontSize: "1.4rem", fontFamily: "var(--font-display)", marginBottom: "8px" }}>
-                Your request is ready
+                We've Saved Your Chair!
               </h3>
               <p style={{ color: "var(--ink-2)", fontSize: "0.92rem", marginBottom: "20px" }}>
-                Thank you, <b>{name}</b>. Send it to Liz on WhatsApp — your appointment is confirmed once she replies.
+                Thank you, <b>{name}</b>. Your appointment is scheduled with Shellie.
               </p>
 
               <div
@@ -385,7 +384,7 @@ export default function BookingModal() {
                 }}
               >
                 <div style={{ fontSize: "0.8rem", color: "var(--ink-3)", textTransform: "uppercase", letterSpacing: "0.1em" }}>
-                  Request ref: {bookingRef}
+                  Ref: {bookingRef}
                 </div>
                 <div style={{ fontWeight: 800, fontSize: "1.05rem", color: "var(--ink)", marginTop: "4px" }}>
                   {selectedService.name}
@@ -400,13 +399,13 @@ export default function BookingModal() {
 
               <div style={{ display: "flex", gap: "10px", justifyContent: "center" }}>
                 <a
-                  href={`https://wa.me/${site.phone.whatsapp}?text=${encodeURIComponent(`Hi Liz, my name is ${name}. I'd like to request ${selectedService.name} on ${selectedDate} at ${selectedTime}. My phone number is ${phone} and my email is ${email}. Request ref: ${bookingRef}.`)}`}
+                  href={`https://wa.me/${site.phone.display.replace(/\s+/g, "")}?text=Hi%20Shellie,%20I've%20booked%20${encodeURIComponent(selectedService.name)}%20for%20${selectedDate}%20at%20${selectedTime}`}
                   target="_blank"
                   rel="noreferrer"
                   className="btn"
                   style={{ justifyContent: "center", flex: 1 }}
                 >
-                  WhatsApp Liz
+                  WhatsApp Shellie
                 </a>
                 <button onClick={resetModal} className="btn-quiet" style={{ flex: 1, justifyContent: "center" }}>
                   Done

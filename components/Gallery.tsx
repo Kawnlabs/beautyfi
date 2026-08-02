@@ -7,12 +7,12 @@ import Art from "./Art";
 import { item } from "@/lib/motion";
 
 const shots = [
-  { variant: "tallA", src: "/images/detail-braids.jpg", label: "Signature Box Braids" },
-  { variant: "wideA", src: "/images/gallery-french-curls.jpg", label: "French Curl Braids" },
-  { variant: "wideB", src: "/images/gallery-wigs.jpg", label: "Customised Wigs" },
-  { variant: "tallB", src: "/images/liz-working.jpg", label: "Braiding with Liz" },
-  { variant: "wideC", src: "/images/booking-chair.jpg", label: "Your Styling Chair" },
-  { variant: "wideA", src: "/images/hero-liz.jpg", label: "The Hackney Salon" },
+  { variant: "tallA", src: "/images/gallery-brows.jpg", label: "Brow Threading & Tinting" },
+  { variant: "wideA", src: "/images/gallery-lashes.jpg", label: "Lash Lift & Tint" },
+  { variant: "wideB", src: "/images/gallery-pedicure.jpg", label: "Luxury Spa Pedicure" },
+  { variant: "tallB", src: "/images/detail-nails.jpg", label: "Gel Manicure Art" },
+  { variant: "wideC", src: "/images/shellie-working.jpg", label: "1:1 Treatment with Shellie" },
+  { variant: "wideA", src: "/images/hero-salon.jpg", label: "The Cheltenham Studio" },
 ] as const;
 
 export default function Gallery() {

@@ -1,14 +1,14 @@
-/* Liz Hair and Beauty Salon — clean responsive design system: tokens, components, unified media queries */
+/* Beautyfi — clean responsive design system: tokens, components, unified media queries */
 
 /* ═══════════════════════════════════════════════════════════
    1 · TOKENS
    ═══════════════════════════════════════════════════════════ */
 :root {
   /* brand */
-  --coral:#E84393;
-  --pink:#4F7CFF;
-  --peach:#F7E8F4;
-  --gold:#F2C14E;
+  --coral:#FF6B81;
+  --pink:#FF8FA3;
+  --peach:#FFD6D6;
+  --gold:#F4C95D;
 
   /* surfaces */
   --ivory:#FAF7F5;
@@ -20,8 +20,8 @@
   --line:rgba(46,25,32,.09);
   --line-2:rgba(46,25,32,.18);
 
-  --grad:linear-gradient(118deg,#E84393 0%,#4F7CFF 58%,#F2C14E 132%);
-  --grad-text:linear-gradient(96deg,#E84393 0%,#4F7CFF 50%,#C98A12 100%);
+  --grad:linear-gradient(118deg,#FF6B81 0%,#FF8FA3 52%,#F4C95D 128%);
+  --grad-text:linear-gradient(96deg,#FF6B81 0%,#FF8FA3 46%,#E5A93C 100%);
 
   /* radius */
   --r1:12px;
@@ -82,13 +82,13 @@
   --line:rgba(249,239,234,.12);
   --line-2:rgba(249,239,234,.22);
 
-  --coral:#F06BAA;
-  --pink:#8AA7FF;
+  --coral:#E88AA1;
+  --pink:#F0A7B9;
   --peach:#321624;
   --gold:#E5C173;
 
-  --grad:linear-gradient(118deg,#F06BAA 0%,#8AA7FF 54%,#E5C173 112%);
-  --grad-text:linear-gradient(96deg,#F06BAA 0%,#8AA7FF 48%,#E5C173 100%);
+  --grad:linear-gradient(118deg,#E88AA1 0%,#E5C173 100%);
+  --grad-text:linear-gradient(96deg,#F0A7B9 0%,#E5C173 100%);
 
   --card:#27121C;
   --glass:rgba(39,18,28,.75);
@@ -776,8 +776,7 @@ blockquote cite {
 .foot p { color: rgba(255,255,255,.9); margin-top: var(--s3); }
 .ft { font-size: 10.5px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; opacity: .85; margin-bottom: var(--s3); }
 .flinks { display: grid; gap: var(--s2); font-size: .96rem; }
-.flinks a, .flinks span { width: fit-content; position: relative; }
-.flinks span { color: rgba(255,255,255,.9); }
+.flinks a { width: fit-content; position: relative; }
 .flinks a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 1.5px; width: 100%; background: #fff; transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
 .flinks a:hover::after { transform: scaleX(1); }
 .insta { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); }

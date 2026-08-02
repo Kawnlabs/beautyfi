@@ -10,19 +10,19 @@ export default function Editorial() {
       <div className="wrap">
         <div className="ed">
           <Reveal kind="scale" className="stack">
-            <Frame variant="portrait" src="/images/liz-working.jpg" alt="Liz carefully braiding a client's hair" />
-            <Frame variant="square" src="/images/detail-braids.jpg" alt="Neatly parted box braids detail" sizes="(max-width: 900px) 46vw, 26vw" />
+            <Frame variant="portrait" src="/images/shellie-working.jpg" alt="Shellie shaping a guest's brows" />
+            <Frame variant="square" src="/images/detail-nails.jpg" alt="Finished manicure detail" sizes="(max-width: 900px) 46vw, 26vw" />
           </Reveal>
 
           <Reveal>
             <span className="eyebrow">The ethos</span>
             <blockquote>
-              “Liz was quick and did my hair exactly how I wanted it.”
-              <cite>Blessing Wanogho · Google review</cite>
+              “Her philosophy is to enhance what you have, not to sell you services that don&apos;t suit you.”
+              <cite>Kay W · Google Local Guide</cite>
             </blockquote>
             <div className="rule" />
             <p className="lede" style={{ marginTop: 0 }}>
-              A welcoming chair, careful hands, and a style shaped around your hair, your scalp and your day.
+              One room, one pair of hands, and as long as the treatment actually takes.
             </p>
             <div style={{ marginTop: "var(--s4)" }}>
               <a className="tlink" href="#reviews">

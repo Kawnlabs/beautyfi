@@ -1,4 +1,4 @@
-# Liz Hair and Beauty Salon — Next.js
+# Beautyfi — Next.js
 
 Next.js 15 (App Router) + TypeScript + Framer Motion + next-themes.
 No Tailwind: the design system lives in `app/globals.css` as CSS custom
@@ -16,31 +16,40 @@ npm run dev
 
 | Path | What it holds |
 |---|---|
-| `app/globals.css` | The whole design system. Tokens at the top: radii, an 8px spacing scale, and the light + `[data-theme="dark"]` palettes. |
-| `lib/site.ts` | Liz's address, phone, WhatsApp number, hours, Google rating, reviews and map query. Change salon details here, not in components. |
-| `lib/treatments.ts` | Liz's service groups and quote rows. |
-| `lib/motion.ts` | Framer Motion variants — shared easing and stagger timing. |
+| `app/globals.css` | The whole design system. Tokens at the top: 4 radii, an 8px spacing scale, and the light + `[data-theme="dark"]` palettes. |
+| `lib/site.ts` | Address, phone, hours, rating, Cal.com link. Change copy here, not in components. |
+| `lib/treatments.ts` | Treatment groups and their price rows. |
+| `lib/motion.ts` | Framer Motion variants — 0.6–0.9s, shared easing, 80ms stagger. |
 | `components/` | One component per section. |
-| `public/logo.png` | Liz's wordmark, used as a **CSS mask** so it recolours per theme. |
-| `public/images/` | Liz salon imagery used by the hero, editorial, gallery and appointment sections. |
+| `public/logo.png` | Shellie's mark, alpha-trimmed. Used as a **CSS mask**, so it recolours per theme instead of disappearing on light backgrounds. |
+| `public/images/` | Drop real photos here. |
 
-## Booking
+## Adding real photos
 
-Every booking control uses `components/BookButton.tsx` and opens
-`components/BookingModal.tsx`. The modal collects the requested service,
-date, time and contact details, then prepares a WhatsApp message to Liz.
-No appointment is treated as confirmed until Liz replies.
+Save as `public/images/hero-salon.jpg`, `shellie-working.jpg`,
+`detail-nails.jpg`. `components/Frame.tsx` shows the SVG artwork until a
+file exists, then swaps to `next/image`. For the gallery, add `src` values
+in `components/Gallery.tsx`.
 
 ## Theming
 
 `next-themes` is configured with `attribute="data-theme"`, which matches the
 `[data-theme="dark"]` block in the CSS. It injects its own blocking script,
-so dark mode does not flash the wrong colour scheme on load.
+so dark mode never flashes white on load. Dark uses the original Beautyfi
+palette (`#241019` / `#2f1720` / `#f7ece2` with rose and gold accents).
+
+The SVG artwork is themed too: its gradient stops carry classes that read
+from CSS variables, so the panels shift to plum-and-rose instead of glowing
+white on a dark page. Same for the Google Map, via `--map-filter`.
+
+## Booking
+
+Every booking control is `components/BookButton.tsx`, pointed at
+`site.calLink`. Update that one value to change every button.
 
 ## Notes
 
-- Ambient CSS animations stay in CSS; Framer Motion handles the intro sequence
-  and scroll reveals.
+- Ambient CSS animations (3D card drift, CTA shine, loader shimmer, map pin
+  pulse) stay in CSS; Framer Motion handles the intro sequence and scroll
+  reveals. Mixing them is deliberate — CSS is cheaper for infinite loops.
 - `prefers-reduced-motion` is respected throughout.
-- Google Maps facts used in the site include Liz's address, phone number,
-  opening hours, 5.0 rating and 172 public reviews.

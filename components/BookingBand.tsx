@@ -14,7 +14,7 @@ export default function BookingBand() {
           <div className="glow" style={{ width: 420, height: 420, opacity: 0.3, top: -190, left: -80 }} />
           <div className="glow" style={{ width: 340, height: 340, opacity: 0.2, bottom: -180, right: -60 }} />
           
-          <span className="eyebrow in">Appointments &amp; walk-ins</span>
+          <span className="eyebrow in">Appointments &amp; Reservations</span>
           
           <h2 style={{ fontSize: "clamp(2.2rem, 5vw, 3.6rem)", marginBottom: "var(--s2)" }}>
             There&apos;s a chair
@@ -23,7 +23,7 @@ export default function BookingBand() {
           </h2>
           
           <p style={{ fontSize: "1.05rem", opacity: 0.95, maxWidth: "52ch", margin: "var(--s2) auto var(--s4)" }}>
-            Liz's welcoming Hackney salon for braids, weave-ons, customised wigs and beauty extras. Appointments are recommended, and walk-ins are welcome when there is space.
+            Shellie's private 1:1 salon on Berkeley Mews. Dedicated, unhurried treatment time—no waiting lists or shared rooms.
           </p>
 
           {/* Chair Photo Bento Frame */}
@@ -41,8 +41,8 @@ export default function BookingBand() {
             }}
           >
             <Image
-              src="/images/booking-chair.jpg"
-              alt="A prepared styling chair at Liz Hair and Beauty Salon"
+              src="/images/chair-booking.jpg"
+              alt="Plush treatment chair at Beautyfi Cheltenham"
               fill
               priority
               sizes="(max-width: 720px) 100vw, 480px"
@@ -51,12 +51,12 @@ export default function BookingBand() {
           </div>
 
           <div style={{ fontSize: "0.92rem", opacity: 0.9, marginTop: "var(--s2)", fontWeight: 600 }}>
-            📍 {site.address.line1}, {site.postcode} &nbsp;·&nbsp; 🕒 {site.summaryHours}
+            📍 {site.address.line1}, {site.address.line2} &nbsp;·&nbsp; 🕒 Weekdays 9am–5pm, Sat until 3pm
           </div>
 
           <span className="spark-wrap" style={{ marginTop: "var(--s4)" }}>
             <BookButton variant="white" shine>
-              Request an appointment <Arrow />
+              Book your 1:1 treatment <Arrow />
             </BookButton>
             <i className="sp" />
             <i className="sp" />

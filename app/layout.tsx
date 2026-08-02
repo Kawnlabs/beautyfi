@@ -24,12 +24,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Liz Hair and Beauty Salon — Hackney, London",
+  title: "Beautyfi — Beauty Salon in Cheltenham",
   description:
-    "Liz Hair and Beauty Salon on Amhurst Road, Hackney. Box braids, cornrows, weave-ons, customised wigs, kids' styles and beauty extras.",
+    "Beautyfi is Shellie's salon on Berkeley Mews, Cheltenham. Eyebrow threading, lash lifts, manicures and pedicures — unhurried and done properly.",
   openGraph: {
-    title: "Liz Hair and Beauty Salon — Hackney, London",
-    description: "Braids, weaves, customised wigs and beauty extras by Liz on Amhurst Road.",
+    title: "Beautyfi — Beauty Salon in Cheltenham",
+    description: "Brows, lashes and nails by Shellie, on Berkeley Mews.",
     locale: "en_GB",
     type: "website",
   },
@@ -41,7 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${display.variable} ${body.variable}`}>
         {/* attribute="data-theme" matches the [data-theme="dark"] block in globals.css.
             next-themes injects its own no-flash script, so dark mode never flashes white. */}
-        <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false} storageKey="liz-theme">
+        <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false} storageKey="bf-theme">
           {children}
         </ThemeProvider>
       </body>

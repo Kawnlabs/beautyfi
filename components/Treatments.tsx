@@ -13,13 +13,13 @@ export default function Treatments() {
       <div className="glow" style={{ width: 460, height: 460, background: "var(--peach)", opacity: 0.32, top: "6%", right: -200 }} />
       <div className="wrap">
         <Reveal className="head">
-          <span className="eyebrow">Services &amp; quotes</span>
+          <span className="eyebrow">Treatments &amp; prices</span>
           <h2>
-            Liz's signature services,
+            Everything Shellie does,
             <br />
-            <span className="it gt">clearly listed.</span>
+            <span className="it gt">plainly priced.</span>
           </h2>
-          <p>Every head is different. Call or WhatsApp Liz for a personal quote before you book.</p>
+          <p>No hidden extras and no upselling. Book the treatment you came for.</p>
         </Reveal>
 
         <Reveal kind="stagger" className="grid g3">

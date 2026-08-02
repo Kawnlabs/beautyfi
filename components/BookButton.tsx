@@ -31,7 +31,10 @@ export default function BookButton({
           .join(" ");
 
   const handleClick = (e: React.MouseEvent) => {
-    onClick?.();
+    if (onClick) {
+      onClick();
+      return;
+    }
     window.dispatchEvent(new CustomEvent("open-booking-modal"));
   };
 

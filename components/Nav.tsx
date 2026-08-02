@@ -7,7 +7,7 @@ import ThemeToggle from "./ThemeToggle";
 import { site } from "@/lib/site";
 
 const links = [
-  { href: "#treatments", label: "Services" },
+  { href: "#treatments", label: "Treatments" },
   { href: "#reviews", label: "Reviews" },
   { href: "#gallery", label: "Gallery" },
   { href: "#visit", label: "Visit" },
@@ -46,7 +46,7 @@ export default function Nav() {
       <header className={`nav ${stuck ? "stuck" : ""}`.trim()}>
         <CalInit />
         <div className="nav-in">
-          <a href="#top" aria-label={`${site.name} home`} onClick={closeMenu}>
+          <a href="#top" aria-label="Beautyfi home" onClick={closeMenu}>
             <span className="mark" />
           </a>
 
@@ -62,7 +62,7 @@ export default function Nav() {
           <div style={{ display: "flex", alignItems: "center", gap: "8px", marginLeft: "auto" }}>
             <div className="desktop-only-btn" style={{ gap: "8px" }}>
               <ThemeToggle />
-              <BookButton size="sm">Request now</BookButton>
+              <BookButton size="sm">Book now</BookButton>
             </div>
 
             {/* Mobile Hamburger Toggle */}
@@ -139,13 +139,13 @@ export default function Nav() {
 
               <div className="m-bento-card">
                 <span className="eyebrow" style={{ margin: 0 }}>Hours</span>
-                <p style={{ fontSize: "0.85rem", fontWeight: 600 }}>{site.summaryHours}</p>
+                <p style={{ fontSize: "0.85rem", fontWeight: 600 }}>Mon–Fri 9–5 · Sat 9–3</p>
               </div>
             </div>
 
             <div style={{ marginTop: "auto", display: "flex", flexDirection: "column", gap: "10px" }}>
               <BookButton shine style={{ width: "100%", justifyContent: "center" }} onClick={closeMenu}>
-                Request an appointment ✨
+                Book a treatment ✨
               </BookButton>
               <a
                 href={site.phone.href}

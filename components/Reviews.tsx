@@ -12,9 +12,9 @@ export default function Reviews() {
         <Reveal className="head">
           <span className="eyebrow">Reviews</span>
           <h2>
-            What Hackney <span className="it gt">says.</span>
+            What Cheltenham <span className="it gt">says.</span>
           </h2>
-          <p>{site.rating.count} public Google reviews — with a {site.rating.score.toFixed(1)} average rating.</p>
+          <p>{site.rating.count} Google reviews — and Shellie replies to every one.</p>
         </Reveal>
 
         <Reveal kind="stagger" className="grid g3">
@@ -23,7 +23,7 @@ export default function Reviews() {
               <span className="stars">★★★★★</span>
               <p className="q">“{r.quote}”</p>
               <div className="reply">
-                <b>Google Maps</b> · Public review excerpt
+                <b>Beautyfi</b> · {r.reply}
               </div>
               <div className="who" style={{ marginTop: "var(--s3)" }}>
                 <span className="av">{r.initial}</span>

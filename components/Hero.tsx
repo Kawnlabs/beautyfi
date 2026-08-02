@@ -27,33 +27,33 @@ export default function Hero() {
 
           <h1>
             <span className="line">
-              <motion.span variants={maskLine}>Braids.</motion.span>
+              <motion.span variants={maskLine}>Feel</motion.span>
             </span>
             <span className="line">
-              <motion.span variants={maskLine}>Weaves.</motion.span>
+              <motion.span variants={maskLine}>beautiful.</motion.span>
             </span>
             <span className="line">
               <motion.span className="it gt" variants={maskLine}>
-                Wigs.
+                Look
               </motion.span>
             </span>
             <span className="line">
               <motion.span className="it gt" variants={maskLine}>
-                with care.
+                confident.
               </motion.span>
             </span>
           </h1>
 
           <motion.p className="lede" variants={rise}>
-            Protective styles, customised wigs and beauty extras by Liz — right beside Hackney Downs.
+            Brows, lashes and nails by Shellie — one guest at a time, on Berkeley Mews.
           </motion.p>
 
           <motion.div className="hero-cta" variants={rise}>
             <BookButton shine>
-              Request an appointment <Arrow />
+              Book a treatment <Arrow />
             </BookButton>
             <a className="btn-quiet" href="#treatments">
-              Explore services
+              View treatments
             </a>
           </motion.div>
 
@@ -69,15 +69,15 @@ export default function Hero() {
           className="hero-vis"
           variants={{ hidden: { opacity: 0, scale: 0.96 }, show: { opacity: 1, scale: 1, transition: { duration: 0.9, ease: EASE } } }}
         >
-          <Frame variant="hero" src="/images/hero-liz.jpg" alt="Inside Liz Hair and Beauty Salon in Hackney" className="in" priority />
+          <Frame variant="hero" src="/images/hero-salon.jpg" alt="Inside the Beautyfi salon" className="in" priority />
           {/* True 3D floating panels — perspective lives on .hero-vis, drift in CSS. */}
           <div className="tile tile-a">
             <div className="k">Signature</div>
-            <div className="v">Box braids</div>
+            <div className="v">Eyebrow threading</div>
           </div>
           <div className="tile tile-b">
             <div className="k">Most loved</div>
-            <div className="v">French curls</div>
+            <div className="v">Lash lift</div>
           </div>
           <div className="tile tile-c">
             <div className="k">Rating</div>
@@ -88,11 +88,11 @@ export default function Hero() {
           <div className="mobile-hero-bento">
             <div className="m-hero-chip">
               <span className="k">Signature</span>
-              <span className="v">Box braids</span>
+              <span className="v">Eyebrow threading</span>
             </div>
             <div className="m-hero-chip">
               <span className="k">Most loved</span>
-              <span className="v">French curls</span>
+              <span className="v">Lash lift</span>
             </div>
             <div className="m-hero-chip">
               <span className="k">Rating</span>

@@ -1,18 +1,13 @@
 /** Everything Shellie might ask you to change lives here. */
 export const site = {
   name: "Beautyfi",
-  shortName: "Beautyfi",
   tagline: "Beauty salon · Cheltenham",
   address: { line1: "Unit 1 Berkeley Mews", line2: "Cheltenham GL50 1DY" },
   postcode: "GL50 1DY",
-  phone: {
-    display: "07791 689108",
-    href: "tel:07791689108",
-    whatsapp: "447791689108",
-  },
+  phone: { display: "07791 689108", href: "tel:07791689108" },
   rating: { score: 4.8, count: 25 },
+  /** Cal.com event path — change once, applies to every booking button. */
   calLink: "beautyfi/consultation",
-  summaryHours: "Mon–Fri 9am–5pm · Sat 9am–3pm · Sun Closed",
   hours: [
     { day: "Monday", time: "9am – 5pm" },
     { day: "Tuesday", time: "9am – 5pm" },

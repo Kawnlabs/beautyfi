@@ -16,7 +16,7 @@ export default function Visit() {
           <h2>
             Come and <span className="it gt">say hello.</span>
           </h2>
-          <p>81 Amhurst Road, moments from Hackney Downs station.</p>
+          <p>Unit 1 Berkeley Mews, a minute from Cheltenham High Street.</p>
         </Reveal>
 
         <div className="visit">
@@ -70,7 +70,7 @@ export default function Visit() {
           {/* Google's default palette is filtered into the brand's neutrals
               (and inverted in dark mode) via --map-filter in globals.css. */}
           <Reveal kind="scale" className="mapcard">
-            <iframe loading="lazy" title="Liz Hair and Beauty Salon on the map" src={embed} />
+            <iframe loading="lazy" title="Beautyfi on the map" src={embed} />
             <span className="pin">
               <i />
             </span>
