@@ -1,9 +1,9 @@
 node_modules
 .next
 _next
-dist
-images
-logo.png
+/dist
+/images
+/logo.png
 out
 .env*
 .DS_Store
